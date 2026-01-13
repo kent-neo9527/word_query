@@ -174,6 +174,7 @@ def get_synonyms_antonyms(word: str, pos: str = None, max_synonyms: int = 12) ->
         word: 要查詢的單詞
         pos: 詞性過濾，可選值: 'n'(noun), 'v'(verb), 'a'(adj), 'r'(adv), 's'(satellite adj)
         max_synonyms: 最多返回多少個近義詞（避免結果過多）
+
     """
     synonyms = set()
     antonyms = set()
